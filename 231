@@ -1,0 +1,3 @@
+code = w3.eth.get_code(addr)
+if code and len(code) > 0:
+    print("Contract exists, source may be unverified")
